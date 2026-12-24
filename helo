@@ -2,3 +2,5 @@ A version in git is known as a commit
 version = commit 
 
 git tracks changes not files 
+
+new VERSION 
